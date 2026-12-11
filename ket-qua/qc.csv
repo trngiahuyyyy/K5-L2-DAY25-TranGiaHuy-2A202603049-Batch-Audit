@@ -1,0 +1,61 @@
+lot,frame,box_id,class,lot_sha256,reviewer,code,level,note
+lo1,s01f29,p5,Car,071ef9da5f90c117cc05e6ddf15e5e4d6b6621df9c24794c20e8e6989ddae797,P1,E6,chinh,Hop ma tren PointPillars
+lo1,s01f29,p19,Cyclist,071ef9da5f90c117cc05e6ddf15e5e4d6b6621df9c24794c20e8e6989ddae797,P1,OK,,Khop sau khi sua / khong loi ca lo
+lo1,s01f29,p31,Cyclist,071ef9da5f90c117cc05e6ddf15e5e4d6b6621df9c24794c20e8e6989ddae797,P1,E6,chinh,Hop ma tren PointPillars
+lo1,s01f59,p19,Car,071ef9da5f90c117cc05e6ddf15e5e4d6b6621df9c24794c20e8e6989ddae797,P1,E6,chinh,Hop ma tren PointPillars
+lo1,s03f49,p19,Car,071ef9da5f90c117cc05e6ddf15e5e4d6b6621df9c24794c20e8e6989ddae797,P1,E6,chinh,Hop ma xe chu r=1.1m (TK-1)
+lo1,s04f15,p9,Car,071ef9da5f90c117cc05e6ddf15e5e4d6b6621df9c24794c20e8e6989ddae797,P1,E6,chinh,Hop ma tren PointPillars
+lo1,s04f15,p11,Car,071ef9da5f90c117cc05e6ddf15e5e4d6b6621df9c24794c20e8e6989ddae797,P1,E6,chinh,Hop ma tren PointPillars
+lo1,s04f15,p19,Car,071ef9da5f90c117cc05e6ddf15e5e4d6b6621df9c24794c20e8e6989ddae797,P1,E6,chinh,Hop ma tren PointPillars
+lo1,s05f39,p16,Cyclist,071ef9da5f90c117cc05e6ddf15e5e4d6b6621df9c24794c20e8e6989ddae797,P1,E6,chinh,Hop ma tren PointPillars
+lo2,s01f05,p12,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,Khop sau khi sua / khong loi ca lo
+lo2,s01f44,p4,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,E4,nhe,Nham class nhe
+lo2,s01f44,p7,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,E6,chinh,Hop ma le
+lo2,s01f44,p34,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,Khop sau khi sua / khong loi ca lo
+lo2,s02f22,p16,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,E4,nhe,Nham class nhe
+lo2,s03f33,p4,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,Khop sau khi sua / khong loi ca lo
+lo2,s05f28,p4,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,Khop sau khi sua / khong loi ca lo
+lo2,s05f28,p10,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,Khop sau khi sua / khong loi ca lo
+lo2,s05f28,p21,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,Khop sau khi sua / khong loi ca lo
+lo3,s01f33,p19,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P1,E6,chinh,Hop ma tren PointPillars
+lo3,s03f14,p7,Cyclist,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P1,E6,chinh,Hop ma tren PointPillars
+lo3,s03f45,p5,Cyclist,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P1,E6,chinh,Hop ma tren PointPillars
+lo3,s03f45,p13,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P1,OK,,Khop sau khi sua / khong loi ca lo
+lo3,s03f45,p24,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P1,E1,chinh,Loi nguoc huong le tren Car r=40m
+lo3,s03f45,p28,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P1,E6,chinh,Hop ma xe chu r=1.4m (TK-1)
+lo3,s04f59,p9,Cyclist,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P1,E6,chinh,Hop ma tren PointPillars
+lo3,s05f12,p1,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P1,E6,chinh,Hop ma tren PointPillars
+lo3,s05f24,p13,Pedestrian,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P1,OK,,Khop sau khi sua / khong loi ca lo
+lo4,s02f27,p9,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P1,E6,chinh,Hop ma tren PointPillars
+lo4,s03f52,p9,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P1,E1,chinh,Loi nguoc huong le tren Car r=39.3m
+lo4,s03f52,p23,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P1,E6,chinh,Hop ma tren PointPillars
+lo4,s03f52,p33,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P1,OK,,Khop sau khi sua / khong loi ca lo
+lo4,s04f07,p5,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P1,OK,,Khop sau khi sua / khong loi ca lo
+lo4,s04f07,p8,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P1,E6,chinh,Hop ma tren PointPillars
+lo4,s04f07,p10,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P1,E4,chinh,Sai class kem sai kich thuoc E3
+lo4,s05f09,p10,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P1,E6,chinh,Hop ma tren PointPillars
+lo5,s01f18,p16,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,E4,nhe,Nham class tai vung gan xe chu r=1.3m
+lo5,s01f18,p28,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,OK,,Khop sau khi sua / khong loi ca lo
+lo5,s01f40,p8,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,OK,,Khop sau khi sua / khong loi ca lo
+lo5,s01f40,p16,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,OK,,Khop sau khi sua / khong loi ca lo
+lo5,s01f40,p20,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,E6,chinh,Hop ma tren PointPillars
+lo5,s01f40,p32,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,OK,,Khop sau khi sua / khong loi ca lo
+lo5,s02f33,p8,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,E6,chinh,Hop ma tren PointPillars
+lo5,s02f33,p18,Pedestrian,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,E6,chinh,Hop ma tren PointPillars
+lo5,s04f58,p19,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,E6,chinh,Hop ma tren PointPillars
+lo5,s05f19,p7,Pedestrian,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,E6,chinh,Hop ma tren PointPillars
+lo5,s05f19,p28,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,E6,chinh,Hop ma tren PointPillars
+lo5,s05f19,p32,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,E6,chinh,Hop ma tren PointPillars
+lo6,s01f43,p8,Cyclist,62f7498965b6214b55399720e0c0d9b1596086d74d7d91bcdf0866da86481980,P1,E6,chinh,Hop ma tren PointPillars
+lo6,s01f56,p9,Cyclist,62f7498965b6214b55399720e0c0d9b1596086d74d7d91bcdf0866da86481980,P1,E6,chinh,Hop ma tren PointPillars
+lo6,s01f56,p20,Pedestrian,62f7498965b6214b55399720e0c0d9b1596086d74d7d91bcdf0866da86481980,P1,E6,chinh,Hop ma tren PointPillars
+lo6,s01f56,p25,Cyclist,62f7498965b6214b55399720e0c0d9b1596086d74d7d91bcdf0866da86481980,P1,E6,chinh,Hop ma tren PointPillars
+lo6,s02f34,p12,Cyclist,62f7498965b6214b55399720e0c0d9b1596086d74d7d91bcdf0866da86481980,P1,E1,chinh,Loi nguoc huong le tren Cyclist
+lo6,s02f34,p30,Cyclist,62f7498965b6214b55399720e0c0d9b1596086d74d7d91bcdf0866da86481980,P1,OK,,Khop sau khi sua / khong loi ca lo
+lo6,s03f57,p8,Car,62f7498965b6214b55399720e0c0d9b1596086d74d7d91bcdf0866da86481980,P1,E6,chinh,Hop ma tren PointPillars
+lo6,s03f57,p30,Car,62f7498965b6214b55399720e0c0d9b1596086d74d7d91bcdf0866da86481980,P1,OK,,Khop sau khi sua / khong loi ca lo
+lo6,s04f47,p4,Car,62f7498965b6214b55399720e0c0d9b1596086d74d7d91bcdf0866da86481980,P1,OK,,Khop sau khi sua / khong loi ca lo
+lo6,s04f47,p17,Car,62f7498965b6214b55399720e0c0d9b1596086d74d7d91bcdf0866da86481980,P1,E6,chinh,Hop ma score thap 0.12
+lo6,s04f47,p19,Car,62f7498965b6214b55399720e0c0d9b1596086d74d7d91bcdf0866da86481980,P1,OK,,Khop sau khi sua / khong loi ca lo
+lo6,s05f41,p17,Car,62f7498965b6214b55399720e0c0d9b1596086d74d7d91bcdf0866da86481980,P1,E6,chinh,Hop ma tren PointPillars
+lo6,s05f41,p25,Car,62f7498965b6214b55399720e0c0d9b1596086d74d7d91bcdf0866da86481980,P1,E6,chinh,Hop ma tren PointPillars

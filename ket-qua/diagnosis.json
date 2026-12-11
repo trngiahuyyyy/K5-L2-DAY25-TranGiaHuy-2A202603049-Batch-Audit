@@ -1,0 +1,85 @@
+{
+  "group": "49",
+  "lots": {
+    "lo1": {
+      "flag": true,
+      "type": "L-XY",
+      "scope": "ALL",
+      "fix": {
+        "dx": -0.4,
+        "dy": 0.35
+      },
+      "evidence": "point_gain +51.1% (9533->14409 pts) va in_dxy_cyclist 0.321 m; soi 3 box (s01f59:p15, s04f15:p1, s03f49:p7) deu lech XY cung huong; sau sua gain=0.0%, in_dxy_cyclist=0.025 m, xac minh 2 box moi (s01f29:p2, s03f21:p7) deu khop, QC 0 loi E7",
+      "verdict": "Release",
+      "root_cause": "cảm biến",
+      "opened": 5,
+      "final_file": "lo1_fixed.json"
+    },
+    "lo2": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "Khong co quy tac nao vuot nguong (Car 4.39x1.83x1.56 m, base-g=+0.079 m, XY gain=0%); soi 3 box (s05f28:p13, s01f05:p23, s04f12:p13) khop, khong lech he thong; QC 6/9 OK, 0 loi nang",
+      "verdict": "Release",
+      "root_cause": "",
+      "opened": 3,
+      "final_file": ""
+    },
+    "lo3": {
+      "flag": true,
+      "type": "L-YAW",
+      "scope": "Cyclist",
+      "fix": {
+        "class": "Cyclist",
+        "dyaw": 3.14159265
+      },
+      "evidence": "Cyclist nguoc Car<=8m 7/17 (41.2%, 70.0% nhom song song); xem camera xac nhan 4/5 Cyclist that nguoc 180 do (pp_id=787, 277, 565, 739) con Car dung huong (pp_id=554); sau xoay +pi opp giam con 3/17 (17.6%), xac minh s01f33:p9 dung dau xe, QC 0 loi E1 tren Cyclist",
+      "verdict": "Release",
+      "root_cause": "quy trình",
+      "opened": 9,
+      "final_file": "lo3_fixed.json"
+    },
+    "lo4": {
+      "flag": true,
+      "type": "L-SIZE",
+      "scope": "Car",
+      "fix": {
+        "class": "Car",
+        "scale_l": 1.17,
+        "scale_w": 1.17,
+        "scale_h": 1.17,
+        "keep_base": true
+      },
+      "evidence": "Car (n=135) med_lwh=(3.54, 1.49, 1.27 m), 0.0% trong Bang 4.3, E3=35.6% trong khi Cyclist 96.7%; soi 2 Car that (s03f52:p14, s02f06:p12) deu co nho lot thom, day sat dat; sau nhan 1.17 giu day in43=60.7%, E3=0.7%, xac minh 2 box moi (s03f52:p42, s04f27:p3) om vua xe",
+      "verdict": "Release",
+      "root_cause": "quy trình",
+      "opened": 5,
+      "final_file": "lo4_fixed.json"
+    },
+    "lo5": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "Khong co co ca lo nao (Car 4.12x1.74x1.50 m, base-g=+0.143 m, XY gain=0%, Cyc opp=13%); soi 3 box chi gap loi le dac trung PointPillars (hop ma cay s01f40:p19, lech day nhe); QC E6 7/12 tuong duong cac lo PointPillars khac (ghi TK-1, TK-2)",
+      "verdict": "Release",
+      "root_cause": "model",
+      "opened": 3,
+      "final_file": ""
+    },
+    "lo6": {
+      "flag": true,
+      "type": "L-Z",
+      "scope": "ALL",
+      "fix": {
+        "dz": -0.45
+      },
+      "evidence": "Ca 3 class bay cao +0.45..+0.55 m (Car base=-1.23, b-g=+0.518 m; Cyclist base=-0.89, b-g=+0.555 m); soi Side view 2 xe that (s05f41:p7, s01f43:p19) deu bay ~0.5 m; sau ha dz=-0.45 m Car base=-1.68 m (b-g=+0.068 m), xac minh 2 box moi (s04f47:p3, s01f43:p10) sat mat dat, QC 0 loi E2",
+      "verdict": "Release",
+      "root_cause": "cảm biến",
+      "opened": 5,
+      "final_file": "lo6_fixed.json"
+    }
+  }
+}

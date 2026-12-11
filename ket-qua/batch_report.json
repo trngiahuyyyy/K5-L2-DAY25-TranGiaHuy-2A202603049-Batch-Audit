@@ -1,0 +1,114 @@
+[
+  {
+    "lot": "lo1",
+    "flag": true,
+    "type": "L-XY",
+    "evidence": {
+      "in_dxy_car": [
+        0.263,
+        0.007
+      ],
+      "in_dxy_norm_car": 0.263,
+      "in_dxy_cyclist": [
+        0.213,
+        -0.24
+      ],
+      "in_dxy_norm_cyclist": 0.321,
+      "in_dxy_pedestrian": [
+        0.215,
+        -0.243
+      ],
+      "in_dxy_norm_pedestrian": 0.324,
+      "base_fg_pts": 9533,
+      "best_fg_pts": 14409,
+      "point_gain_ratio": 0.511,
+      "suggested_fix_dxy": [
+        -0.4,
+        0.3
+      ],
+      "shift_norm_m": 0.5
+    },
+    "rule": "batch_rule_xy"
+  },
+  {
+    "lot": "lo2",
+    "flag": false,
+    "type": "L-NONE",
+    "evidence": {}
+  },
+  {
+    "lot": "lo3",
+    "flag": true,
+    "type": "L-YAW",
+    "evidence": {
+      "cyclist_car_pairs_8m": 17,
+      "opposite_gt_135": 7,
+      "aligned_lt_45": 3,
+      "opposite_rate": 0.412,
+      "opposite_among_parallel": 0.7
+    },
+    "rule": "batch_rule_yaw"
+  },
+  {
+    "lot": "lo4",
+    "flag": true,
+    "type": "L-SIZE",
+    "evidence": {
+      "med_lwh_car": [
+        3.54,
+        1.486,
+        1.274
+      ],
+      "in_table_4_3_car": 0.0,
+      "e3_rate_car": 0.356,
+      "n_car": 135,
+      "outside_axes_car": 3,
+      "med_lwh_cyclist": [
+        1.901,
+        0.684,
+        1.769
+      ],
+      "in_table_4_3_cyclist": 0.967,
+      "e3_rate_cyclist": 0.0,
+      "n_cyclist": 30,
+      "med_lwh_pedestrian": [
+        0.841,
+        0.757,
+        1.743
+      ],
+      "in_table_4_3_pedestrian": 0.6,
+      "e3_rate_pedestrian": 0.2,
+      "n_pedestrian": 5
+    },
+    "rule": "batch_rule_size"
+  },
+  {
+    "lot": "lo5",
+    "flag": false,
+    "type": "L-NONE",
+    "evidence": {}
+  },
+  {
+    "lot": "lo6",
+    "flag": true,
+    "type": "L-Z",
+    "evidence": {
+      "median_base_car": -1.23,
+      "n_car": 128,
+      "median_base_minus_ground_car": 0.518,
+      "ng_car": 117,
+      "ref_car": -1.74,
+      "median_base_cyclist": -0.89,
+      "n_cyclist": 59,
+      "median_base_minus_ground_cyclist": 0.555,
+      "ng_cyclist": 56,
+      "ref_cyclist": -1.56,
+      "median_base_pedestrian": -0.852,
+      "n_pedestrian": 5,
+      "median_base_minus_ground_pedestrian": 0.873,
+      "ng_pedestrian": 5,
+      "ref_pedestrian": -1.46
+    },
+    "rule": "batch_rule_base"
+  }
+]

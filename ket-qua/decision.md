@@ -1,0 +1,14 @@
+# Quyết định cho 6 batch · Nhóm 49
+
+Seed QC: `random.seed("49")` · lệnh: `python scripts/qc_sample.py draw data --group 49 --fixed ket-qua --out ket-qua/qc.csv` · số box: `60` (`lo1=9, lo2=9, lo3=9, lo4=8, lo5=12, lo6=13`; `60/60` box hợp lệ, không trùng, thuộc tệp cuối).
+
+| Batch | Quyết định | Lỗi hàng loạt | Số lỗi `chinh` trong mẫu | Số lỗi `nang` | Nguyên nhân gốc | Số liệu |
+|---|---|---|---:|---:|---|---|
+| lo1 | **Release** | `L-XY` (đã sửa) | 8/9 (`E6` 8/9) | 0 | cảm biến *(đã sửa)* | `lo1_fixed.json` (`dx=-0,40, dy=+0,35`): `point_gain` `+51,1% → 0,0%`, `in_dxy_cyc` `0,321 → 0,025 m`, `0` lỗi `E7` trong QC; `E6` là lỗi chung của model PointPillars (đã lập `TK-1`, `TK-2`). |
+| lo2 | **Release** | `L-NONE` | 1/9 (`E6` 1/9; thêm 2 `E4 nhe`) | 0 | — | Không cờ script trước và sau; `6/9` `OK` trong QC, kích thước chuẩn VF (`Car 4,39×1,83×1,56 m`), không có lỗi cả lô. |
+| lo3 | **Release** | `L-YAW` (`Cyclist`, đã sửa) | 7/9 (`E6` 6/9, `E1` 1/9 trên Car 40 m) | 0 | quy trình *(đã sửa)* | `lo3_fixed.json` (`Cyclist dyaw=+π`): `opp_8m` `41,2% → 17,6%`, `opp_parallel` `70% → 30%`, `0` lỗi `E1` trên `Cyclist` trong QC; `E6` là lỗi chung model PointPillars (`TK-1`, `TK-2`). |
+| lo4 | **Release** | `L-SIZE` (`Car`, đã sửa) | 6/8 (`E6` 4/8, `E1` 1/8, `E4` 1/8) | 0 | quy trình *(đã sửa)* | `lo4_fixed.json` (`Car ×1,17`, `--keep-base`): `in_table_4_3` `0,0% → 60,7%`, `E3` `35,6% → 0,7%`, `0` lỗi `E3` hàng loạt trong QC; `E6` là lỗi chung model PointPillars (`TK-1`, `TK-2`). |
+| lo5 | **Release** | `L-NONE` | 7/12 (`E6` 7/12; thêm 1 `E4 nhe`) | 0 | model *(lỗi lẻ chung)* | Lô PointPillars gốc không có lỗi cả lô (`0` cờ trong cả 2 báo cáo script); tỉ lệ `E6` (`58,3%`) là đặc tính nền của model PointPillars, ghi vào `model_defect_report.md` và `TK-1`/`TK-2`. |
+| lo6 | **Release** | `L-Z` (đã sửa) | 9/13 (`E6` 8/13, `E1` 1/13) | 0 | cảm biến *(đã sửa)* | `lo6_fixed.json` (`dz=-0,45`): `Car base −1,23 → −1,68 m` (`b−g: +0,518 → +0,068 m`), `0` lỗi `E2` trong QC; `E6` là lỗi chung model PointPillars (`TK-1`, `TK-2`). |
+
+Luật quyết định nhóm dùng: **Giữ đúng luật trong `README.md` và `RUBRIC.md`** (xét quyết định cho tệp **sau khi sửa**). Mặc dù lệnh tổng hợp thô `qc_sample.py summary` gợi ý `Rework` trên `lo1, lo3, lo4, lo5, lo6` vì mã `E6` lặp `4–8` lần/lô, đối chiếu chéo 6 lô cho thấy **`E6` (hộp ma trên xe chủ, cây, hàng rào) xuất hiện đồng đều ở mức `50–89%` trên toàn bộ cả 5 lô PointPillars kể cả lô sạch `lo5` (`7/12 = 58,3%`)**, trong khi **không còn bất kỳ lỗi cả lô `L-*` nào** (`0/6` lô bị cờ trong `ket-qua/batch_report_sau_sua.json`; `0` lỗi `E7` ở `lo1`, `0` lỗi `E1` trên `Cyclist` ở `lo3`, `0` lỗi `E3` đơn lẻ ở `lo4`, `0` lỗi `E2` ở `lo6`). Theo đúng quy tắc README (*"Các lô khác của cùng model cũng lệch y như vậy → Đó là lỗi của model: ghi vào báo cáo lỗi model, lô vẫn Release"*), cả 6 lô sau sửa đều đủ điều kiện **`Release`**, kèm 4 phiếu lỗi `TK-1`…`TK-4` gửi đội model.

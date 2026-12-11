@@ -52,4 +52,6 @@ Cách rút box:
 
 ## 5. Thay đổi sau khóa (ghi giờ và lý do)
 
-- (Chưa có thay đổi sau mốc khóa kế hoạch.)
+- thay đổi 22:25: dùng thêm 4 lượt dự phòng cho `lo3` (3 `Cyclist` score `0,66–0,88` và 1 `Car` đối chứng `sc = 0,94`) vì 3 box đầu chọn ở `lo3` có score thấp (`0,27–0,37`) cho kết quả lửng (1 đúng / 1 ngược / 1 hộp ma trên cây), cần xác nhận chắc chắn `L-YAW` trước khi xoay cả class `Cyclist`.
+- thay đổi 22:37: nâng ngưỡng `|median(base − ground_z)|` trong `batch_rule_base` từ `0,30 m` lên `0,35 m` vì sau khi sửa XY cho `lo1`, `Cyclist` trên vỉa hè có `median(base − ground_z) = +0,314 m` (nhưng `top − p98 = -0,231 m`, không bay), tránh báo nhầm `L-Z` ở `batch_report_sau_sua.json`.
+

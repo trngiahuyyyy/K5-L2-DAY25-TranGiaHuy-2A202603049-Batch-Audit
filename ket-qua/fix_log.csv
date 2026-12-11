@@ -1,0 +1,5 @@
+lot,scope,class,param,value,reason,n_boxes,before,after,rechecked
+lo1,lo,ALL,"dx,dy","-0.40,0.35","L-XY: toan lo lech ngang dong loat (3/3 box vong 2 xac nhan cung huong)",220,"gain=+51.1% (9533->14409 pts); in_dxy_cyc=0.321m","gain=0.0% (14442 pts); in_dxy_cyc=0.025m","s01f29:p2;s03f21:p7"
+lo3,lo,Cyclist,dyaw,3.14159265,"L-YAW: Cyclist nguoc dau 180 do (4/5 Cyclist that xac nhan tren camera; Car dung huong)",38,"opp_8m=7/17 (41.2%); opp_parallel=70.0%","opp_8m=3/17 (17.6%); opp_parallel=30.0%","s03f45:p17;s01f33:p9"
+lo4,lo,Car,"scale_l,scale_w,scale_h,keep_base","1.17,1.17,1.17,true","L-SIZE: Car co nho ~0.85x giu day (2/2 xe that xac nhan; Cyclist binh thuong)",135,"med_lwh=(3.54,1.49,1.27); in43=0.0%; E3=35.6%","med_lwh=(4.14,1.74,1.49); in43=60.7%; E3=0.7%","s03f52:p42;s04f27:p3"
+lo6,lo,ALL,dz,-0.45,"L-Z: toan lo bay lo lung ~0.45-0.50m (2/2 xe that xac nhan tren Side view)",192,"Car base=-1.23 (b-g=+0.518); Cyc base=-0.89 (b-g=+0.555)","Car base=-1.68 (b-g=+0.068); Cyc base=-1.34 (b-g=+0.105)","s04f47:p3;s01f43:p10"
